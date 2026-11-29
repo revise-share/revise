@@ -1,216 +1,93 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Download Revise App</title>
-  <link rel="icon" type="image/png" href="favicon.png" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
-  <style>
-    * {
-      margin: 0; padding: 0;
-      box-sizing: border-box;
-      font-family: 'Inter', sans-serif;
-    }
-
-    body {
-      background: linear-gradient(to right, #e0eafc, #cfdef3);
-      overflow: hidden;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      padding: 1rem;
-      position: relative;
-    }
-
-    .background-animation {
-      position: absolute;
-      top: 0; left: 0;
-      width: 100%; height: 100%;
-      overflow: hidden;
-      z-index: 0;
-      pointer-events: none;
-    }
-
-    .background-animation .circle {
-      position: absolute;
-      width: 80px;
-      height: 80px;
-      background: rgba(255, 255, 255, 0.12);
-      border-radius: 50%;
-      box-shadow: 0 0 40px rgba(255, 255, 255, 0.3);
-      animation: floatUp 18s ease-in-out infinite;
-    }
-
-    @keyframes floatUp {
-      0% { transform: translateY(0) scale(1); opacity: 0.6; }
-      50% { transform: translateY(-50px) scale(1.2); opacity: 0.9; }
-      100% { transform: translateY(-100px) scale(1); opacity: 0.3; }
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .content-container {
-      background: white;
-      padding: 2rem;
-      border-radius: 16px;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
-      max-width: 450px;
-      width: 90%;
-      position: relative;
-      z-index: 1;
-      animation: fadeIn 0.6s ease forwards;
-    }
-
-    .modal {
-      position: fixed;
-      z-index: 100;
-      left: 0;
-      top: 0;
-      width: 100%;
-      height: 100%;
-      background-color: rgba(0,0,0,0.6);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .modal-content {
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      max-height: 85vh;
-    }
-
-    .modal-content h2 { color: #c0392b; font-size: 24px; margin-bottom: 1rem; font-weight: 700; }
-    .modal-body { overflow-y: auto; color: #333; font-size: 16px; line-height: 1.6; margin: 1rem 0; }
-    .modal-content strong { color: #c0392b; }
-    .modal-buttons { display: flex; justify-content: center; margin-top: 1.5rem; gap: 1rem; padding-top: 1rem; border-top: 1px solid #eee; }
-    .modal-btn { padding: 12px 24px; border: none; border-radius: 8px; font-size: 16px; font-weight: 600; cursor: pointer; transition: all 0.3s ease; }
-    .accept-btn { background-color: #28a745; color: white; }
-    .accept-btn:hover { background-color: #218838; }
-    .deny-btn { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
-    .deny-btn:hover { background-color: #f1b0b7; }
-
-    .card {
-      display: none;
-      text-align: center;
-    }
-    .logo { width: 100px; height: 100px; margin-bottom: 1rem; }
-    .card h1 { font-size: 26px; color: #333; margin-bottom: 0.5rem; }
-    .card p { color: #666; font-size: 16px; margin-bottom: 1rem; }
-    .download-btn { background-color: #007bff; color: white; padding: 14px 28px; border: none; border-radius: 8px; text-decoration: none; font-size: 18px; font-weight: 600; transition: background-color 0.3s ease; display: inline-block; margin-bottom: 1rem; }
-    .download-btn:hover { background-color: #0056b3; }
-    .version { font-size: 14px; color: #888; margin-bottom: 1rem; }
-    .qr-code { margin-top: 1rem; }
-    .footer { margin-top: 1.5rem; font-size: 12px; color: #999; }
-
-    .denied-message {
-        display: none;
-        text-align: center;
-    }
-    .denied-message .emoji { font-size: 48px; margin-bottom: 1rem; }
-    .denied-message h2 { color: #d9534f; font-size: 24px; margin-bottom: 0.5rem; font-weight: 700; }
-    .denied-message p { color: #555; font-size: 16px; line-height: 1.6; max-width: 360px; margin: 0 auto; }
-    .denied-message .tip { font-size: 13px; color: #888; margin-top: 1rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revise – Study smarter, remember longer</title>
+<meta name="description" content="Revise is a free Android app for question revision, spaced repetition and focus tracking. Download the latest version.">
+<meta property="og:title" content="Revise – Study smarter, remember longer">
+<meta property="og:description" content="Question bank, smart revision, Flow focus timer and detailed stats. Free for Android.">
+<meta property="og:image" content="logo.png">
+<meta name="theme-color" content="#0F0B1A">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="nav">
+  <a class="brand" href="#top"><img src="logo.png" alt="" width="34" height="34"><span>Revise</span></a>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#install">Install</a>
+    <a class="btn btn-sm js-download" href="#install">Download</a>
+  </nav>
+</header>
 
-  <div class="background-animation">
-    <div class="circle" style="top: 10%; left: 20%; animation-delay: 0s;"></div>
-    <div class="circle" style="top: 40%; left: 70%; animation-delay: 3s;"></div>
-    <div class="circle" style="top: 80%; left: 30%; animation-delay: 6s;"></div>
-    <div class="circle" style="top: 60%; left: 50%; animation-delay: 1.5s;"></div>
-    <div class="circle" style="top: 20%; left: 85%; animation-delay: 4s;"></div>
-  </div>
-
-  <div id="warningModal" class="modal">
-    <div class="modal-content content-container">
-      <h2>🚨 Important Update🚨</h2>
-      <div class="modal-body">
-        <p>
-          Dear Revise User,<br><br>
-          We're writing to inform you about an important upcoming update to the Revise app. We are excited to introduce a powerful new offline <strong>Backup and Restore</strong> feature.<br><br>
-          To implement this, users on older versions will have their <strong>local data reset</strong> upon updating.<br><br>
-          We are truly sorry for this one-time inconvenience. Once updated, you can use the backup feature to protect your data going forward.<br><br>
-          Thank you for your understanding.
-        </p>
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <span class="badge">Free for Android</span>
+      <h1>Study smarter.<br><span class="grad">Remember longer.</span></h1>
+      <p class="lead">Revise turns your questions and mistakes into a daily revision habit, with spaced repetition, a distraction-free focus timer and stats that show how you really study.</p>
+      <div class="cta">
+        <a class="btn btn-lg js-download" id="heroDownload" href="#install">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+          <span>Download APK</span>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#features">See features</a>
       </div>
-      <div class="modal-buttons">
-        <button id="denyBtn" class="modal-btn deny-btn">Cancel Update</button>
-        <button id="acceptBtn" class="modal-btn accept-btn">I Understand, Continue</button>
+      <p class="meta" id="releaseMeta">Checking the latest version…</p>
+    </div>
+    <div class="hero-art">
+      <div class="glow"></div>
+      <img src="logo.png" alt="Revise app logo" class="hero-logo">
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <h2>Everything you need to revise</h2>
+    <p class="sub">Built for students who want to actually remember what they study.</p>
+    <div class="grid">
+      <article class="card"><div class="ico">📚</div><h3>Question bank</h3><p>Save questions with images, options, solutions, topics and difficulty. Everything is organised by subject.</p></article>
+      <article class="card"><div class="ico">🔁</div><h3>Smart revision</h3><p>Spaced repetition brings back the right questions at the right time, with extra attention on your weak spots.</p></article>
+      <article class="card"><div class="ico">⏱️</div><h3>Flow focus mode</h3><p>A clean stopwatch for deep study sessions, tagged by subject, with streaks and daily progress.</p></article>
+      <article class="card"><div class="ico">📊</div><h3>Detailed stats</h3><p>Weekly comparisons, 30-day trends, power hours and subject balance in one view.</p></article>
+      <article class="card"><div class="ico">📄</div><h3>PDF export</h3><p>Turn your questions into a neat, printable PDF. Hindi and English both supported.</p></article>
+      <article class="card"><div class="ico">☁️</div><h3>Backup &amp; restore</h3><p>Move to a new phone without losing your questions or progress.</p></article>
+    </div>
+  </section>
+
+  <section id="install" class="section install">
+    <h2>Download &amp; install</h2>
+    <p class="sub" id="installSub">Latest version</p>
+    <div class="install-card">
+      <div class="ver">
+        <img src="logo.png" alt="" width="64" height="64">
+        <div>
+          <div class="ver-name" id="verName">Revise</div>
+          <div class="ver-meta" id="verMeta">—</div>
+        </div>
       </div>
+      <a class="btn btn-lg btn-block js-download" id="mainDownload" href="#" aria-disabled="true">Download latest APK</a>
+      <p class="notes" id="verNotes"></p>
+      <p class="err" id="errBox" hidden>Could not load the latest version. Please refresh the page and try again.</p>
     </div>
-  </div>
 
-  <div id="downloadCard" class="card content-container">
-    <img src="logo.png" alt="App Logo" class="logo" />
-    <h1>📱 Revise App</h1>
-    <p>Download the latest version of the app below:</p>
-    <div class="version" id="versionText"></div>
-    <a class="download-btn" id="downloadLink" href="" download>Download APK ⬇</a>
-    <div class="footer">
-      Developed by M.K. Verma
-    </div>
-  </div>
+    <ol class="steps">
+      <li><b>Download</b> the APK using the button above. Your browser may warn that this type of file can harm your device. Choose <em>Download anyway</em>.</li>
+      <li><b>Open</b> the downloaded file from your notifications or the Downloads folder.</li>
+      <li>If asked, tap <b>Settings</b> and turn on <em>Allow from this source</em> for your browser or file manager, then go back.</li>
+      <li>Tap <b>Install</b>, then <b>Open</b>. That's it!</li>
+    </ol>
+    <p class="small">Revise is installed directly from this page, not from the Play Store. Once installed, the app updates itself and you can also update manually from inside the app.</p>
+  </section>
+</main>
 
-  <div id="deniedMessage" class="denied-message content-container">
-    <div class="emoji">❌</div>
-    <h2>Update Cancelled</h2>
-    <p>
-      You’ve chosen not to continue with the update for now. That’s totally okay!<br><br>
-      Just remember to keep your app up to date to enjoy the latest features and ensure your data stays safe.
-    </p>
-    <p class="tip">Tip: You can refresh the page and click “I Understand” to update anytime.</p>
-  </div>
-
-  <script>
-    const warningModal = document.getElementById("warningModal");
-    const downloadCard = document.getElementById("downloadCard");
-    const deniedMessage = document.getElementById("deniedMessage");
-    const acceptBtn = document.getElementById("acceptBtn");
-    const denyBtn = document.getElementById("denyBtn");
-    
-    const version = "1.9";
-    const releaseDate = "2025-08-12";
-    const apkFileName = `Revise-v${version}.apk`;
-    
-    const googleDriveFileId = "1TUq_rbXZkETcvznQHlY5WX-jEsq7P5lC";  
-    const directDownloadUrl = `https://drive.google.com/uc?export=download&id=${googleDriveFileId}`;
-
-    function showInitialModal() {
-      warningModal.style.display = "flex";
-      downloadCard.style.display = "none";
-      deniedMessage.style.display = "none";
-    }
-
-    acceptBtn.addEventListener("click", () => {
-      warningModal.style.display = "none";
-      deniedMessage.style.display = "none";
-      downloadCard.style.display = "block";
-
-      document.getElementById("versionText").textContent = `Version: ${version} | Release: ${releaseDate}`;
-      const downloadLink = document.getElementById("downloadLink");
-      downloadLink.href = directDownloadUrl;
-      downloadLink.download = apkFileName;
-      QRCode.toCanvas(document.getElementById("qrCanvas"), directDownloadUrl, { width: 140 });
-    });
-
-    denyBtn.addEventListener("click", () => {
-      warningModal.style.display = "none";
-      downloadCard.style.display = "none";
-      deniedMessage.style.display = "block";
-    });
-
-    window.onload = () => {
-      showInitialModal();
-    };
-  </script>
+<footer>
+  <div class="brand"><img src="logo.png" alt="" width="26" height="26"><span>Revise</span></div>
+  <p>Made for students who revise.</p>
+</footer>
+<script src="app.js"></script>
 </body>
 </html>
