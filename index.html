@@ -3,90 +3,230 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Revise – Study smarter, remember longer</title>
-<meta name="description" content="Revise is a free Android app for question revision, spaced repetition and focus tracking. Download the latest version.">
+<title>Revise – Question revision, focus timer and study stats for Android</title>
+<meta name="description" content="Revise is a free Android app that helps students build a question bank, revise with spaced repetition, track focus time and see detailed study stats. Download the latest APK.">
 <meta property="og:title" content="Revise – Study smarter, remember longer">
-<meta property="og:description" content="Question bank, smart revision, Flow focus timer and detailed stats. Free for Android.">
+<meta property="og:description" content="Question bank, smart revision, Flow focus timer, live stats and PDF export. Free for Android.">
 <meta property="og:image" content="logo.png">
-<meta name="theme-color" content="#0F0B1A">
+<meta name="theme-color" content="#0b0716">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="nav">
+<div class="bg" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i></div>
+
+<header class="nav" id="nav">
   <a class="brand" href="#top"><img src="logo.png" alt="" width="34" height="34"><span>Revise</span></a>
   <nav>
+    <a href="#how">How it works</a>
+    <a href="#showcase">Highlights</a>
     <a href="#features">Features</a>
-    <a href="#install">Install</a>
-    <a class="btn btn-sm js-download" href="#install">Download</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn btn-sm" href="#download">Download</a>
   </nav>
 </header>
 
 <main id="top">
-  <section class="hero">
-    <div class="hero-text">
-      <span class="badge">Free for Android</span>
-      <h1>Study smarter.<br><span class="grad">Remember longer.</span></h1>
-      <p class="lead">Revise turns your questions and mistakes into a daily revision habit, with spaced repetition, a distraction-free focus timer and stats that show how you really study.</p>
-      <div class="cta">
-        <a class="btn btn-lg js-download" id="heroDownload" href="#install">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
-          <span>Download APK</span>
-        </a>
-        <a class="btn btn-ghost btn-lg" href="#features">See features</a>
+<!-- HERO -->
+<section class="hero wrap">
+  <div class="hero-text reveal">
+    <span class="badge"><b class="dot"></b> Free for Android</span>
+    <h1>Study smarter.<br><span class="grad">Remember longer.</span></h1>
+    <p class="lead">Revise brings your question bank, daily revision, a distraction-free focus timer and honest study stats into one app, so you always know what to revise next and how you are really doing.</p>
+    <div class="cta">
+      <a class="btn btn-lg js-download" href="#download">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+        <span class="js-dl-label">Download APK</span>
+      </a>
+      <a class="btn btn-ghost btn-lg" href="#how">See how it works</a>
+    </div>
+    <ul class="ticks">
+      <li>No sign-up needed to start</li>
+      <li>Hindi and English friendly</li>
+      <li>Auto-updates inside the app</li>
+    </ul>
+    <p class="meta" id="releaseMeta">Checking the latest version…</p>
+  </div>
+  <div class="hero-art reveal">
+    <div class="glow"></div>
+    <div class="phone"><img src="shot-timer.jpg" alt="Revise Flow focus timer screen" loading="eager"></div>
+    <div class="float-chip c1"><b>1h 12m</b><span>studied today</span></div>
+    <div class="float-chip c2"><b>4 days</b><span>day streak</span></div>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<section class="strip wrap reveal">
+  <div><b>All-in-one</b><span>revise, focus and stats</span></div>
+  <div><b>Smart</b><span>spaced repetition</span></div>
+  <div><b>Live</b><span>session stats</span></div>
+  <div><b>Offline</b><span>works without internet</span></div>
+</section>
+
+<!-- HOW -->
+<section id="how" class="section wrap">
+  <h2 class="reveal">Three steps to a better routine</h2>
+  <p class="sub reveal">No complicated setup. Add, revise, improve.</p>
+  <div class="steps3">
+    <article class="step reveal"><span class="num">1</span><h3>Add your questions</h3><p>Type a question or snap a photo of it. Add options, the correct answer, a solution image, the topic and the difficulty. Everything is sorted by subject.</p></article>
+    <article class="step reveal"><span class="num">2</span><h3>Revise every day</h3><p>Revise picks what you should look at today, brings back the questions you keep getting wrong and keeps a streak going so the habit sticks.</p></article>
+    <article class="step reveal"><span class="num">3</span><h3>Focus and track</h3><p>Start a Flow session for a subject, study without distractions and watch your weekly totals, streaks and best hours grow.</p></article>
+  </div>
+</section>
+
+<!-- SHOWCASE -->
+<section id="showcase" class="section wrap">
+  <h2 class="reveal">Built around how students actually study</h2>
+  <p class="sub reveal">A closer look at the three things you will use every day.</p>
+
+  <div class="show reveal">
+    <div class="show-text">
+      <span class="tag">Revise</span>
+      <h3>A question bank that works for you</h3>
+      <p>Keep every question you meet in one place and turn them into real practice.</p>
+      <ul class="list">
+        <li><b>Photo or text questions</b> with four options and a marked correct answer</li>
+        <li><b>Solution images</b> so the explanation is always next to the question</li>
+        <li><b>Spaced repetition</b> schedules each question again just before you forget it</li>
+        <li><b>Timed quiz and weakest-topic quiz</b> to test yourself under pressure</li>
+        <li><b>Mistake notes</b> to write down why you got it wrong</li>
+        <li><b>Bookmarks and learned status</b> to separate what you know from what you don't</li>
+      </ul>
+    </div>
+    <div class="show-art q-art">
+      <div class="qcard">
+        <div class="qhead"><span class="qn">Q12</span><span class="qt">Mechanics</span><span class="chip hard">Hard</span></div>
+        <p class="qtext">A body of mass 2 kg moves with a constant acceleration of 3 m/s². What is the net force on it?</p>
+        <div class="opts"><div>A<span>3 N</span></div><div class="ok">B<span>6 N</span></div><div>C<span>9 N</span></div><div>D<span>1.5 N</span></div></div>
       </div>
-      <p class="meta" id="releaseMeta">Checking the latest version…</p>
     </div>
-    <div class="hero-art">
-      <div class="glow"></div>
-      <img src="logo.png" alt="Revise app logo" class="hero-logo">
-    </div>
-  </section>
+  </div>
 
-  <section id="features" class="section">
-    <h2>Everything you need to revise</h2>
-    <p class="sub">Built for students who want to actually remember what they study.</p>
-    <div class="grid">
-      <article class="card"><div class="ico">📚</div><h3>Question bank</h3><p>Save questions with images, options, solutions, topics and difficulty. Everything is organised by subject.</p></article>
-      <article class="card"><div class="ico">🔁</div><h3>Smart revision</h3><p>Spaced repetition brings back the right questions at the right time, with extra attention on your weak spots.</p></article>
-      <article class="card"><div class="ico">⏱️</div><h3>Flow focus mode</h3><p>A clean stopwatch for deep study sessions, tagged by subject, with streaks and daily progress.</p></article>
-      <article class="card"><div class="ico">📊</div><h3>Detailed stats</h3><p>Weekly comparisons, 30-day trends, power hours and subject balance in one view.</p></article>
-      <article class="card"><div class="ico">📄</div><h3>PDF export</h3><p>Turn your questions into a neat, printable PDF. Hindi and English both supported.</p></article>
-      <article class="card"><div class="ico">☁️</div><h3>Backup &amp; restore</h3><p>Move to a new phone without losing your questions or progress.</p></article>
+  <div class="show rev reveal">
+    <div class="show-text">
+      <span class="tag">Flow focus timer</span>
+      <h3>Distraction-free sessions with real tracking</h3>
+      <p>Start a session, pick the subject and just study. Revise keeps count so you don't have to.</p>
+      <ul class="list">
+        <li><b>Subject-wise tracking</b> with your own colours</li>
+        <li><b>Daily goal and streaks</b> to keep you consistent</li>
+        <li><b>Focus levels</b> that reward longer, deeper sessions</li>
+        <li><b>Pause control</b> with a short undo window if you stop by mistake</li>
+        <li><b>Home screen widget</b> and notification to check the timer quickly</li>
+      </ul>
     </div>
-  </section>
+    <div class="show-art"><div class="phone sm"><img src="shot-timer.jpg" alt="Flow timer" loading="lazy"></div></div>
+  </div>
 
-  <section id="install" class="section install">
-    <h2>Download &amp; install</h2>
-    <p class="sub" id="installSub">Latest version</p>
-    <div class="install-card">
+  <div class="show reveal">
+    <div class="show-text">
+      <span class="tag">Stats</span>
+      <h3>Stats that tell you the truth</h3>
+      <p>See where your time really goes, and watch it update live while a session is running.</p>
+      <ul class="list">
+        <li><b>Today ring</b>, weekly comparison and a 30-day trend with tap-for-details bars</li>
+        <li><b>Calendar heatmap</b> of every study day, with missed days visible</li>
+        <li><b>Power hours</b> showing when you focus best</li>
+        <li><b>Subject breakdown</b> with balance score and subjects that need attention</li>
+        <li><b>Focus quality</b>: average session, deep sessions, efficiency and pauses</li>
+      </ul>
+    </div>
+    <div class="show-art"><div class="shot"><img src="shot-focus.jpg" alt="Focus overview statistics" loading="lazy"></div></div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="section wrap">
+  <h2 class="reveal">Everything in one app</h2>
+  <p class="sub reveal">Small details that make daily use smooth.</p>
+  <div class="grid">
+    <article class="card reveal"><div class="ico">📚</div><h3>Question bank</h3><p>Organise by subject and topic, with difficulty, source and search.</p></article>
+    <article class="card reveal"><div class="ico">🔁</div><h3>Spaced repetition</h3><p>Questions return on a smart schedule based on how well you remembered them.</p></article>
+    <article class="card reveal"><div class="ico">🎯</div><h3>Weakest-topic quiz</h3><p>Automatically practise the areas where you make the most mistakes.</p></article>
+    <article class="card reveal"><div class="ico">⏱️</div><h3>Timed quiz</h3><p>Practise against the clock and review every answer afterwards.</p></article>
+    <article class="card reveal"><div class="ico">🔥</div><h3>Streaks and goals</h3><p>Set a daily study goal and keep your streak alive.</p></article>
+    <article class="card reveal"><div class="ico">📊</div><h3>Detailed statistics</h3><p>Weekly, monthly and all-time views with subject comparisons.</p></article>
+    <article class="card reveal"><div class="ico">📄</div><h3>PDF export</h3><p>Create a clean, printable question paper. Hindi text renders correctly.</p></article>
+    <article class="card reveal"><div class="ico">☁️</div><h3>Backup &amp; restore</h3><p>Save everything to a file and move to a new phone without losing progress.</p></article>
+    <article class="card reveal"><div class="ico">🧑‍🏫</div><h3>Mentor link</h3><p>Optionally share your study progress with a mentor who can guide you.</p></article>
+    <article class="card reveal"><div class="ico">🔄</div><h3>Sync across devices</h3><p>Sign in to keep your study time in step on more than one phone.</p></article>
+    <article class="card reveal"><div class="ico">🧩</div><h3>Home widget</h3><p>See your timer and progress straight from the home screen.</p></article>
+    <article class="card reveal"><div class="ico">⬆️</div><h3>Easy updates</h3><p>The app tells you when a new version is ready and installs it in a few taps.</p></article>
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section id="download" class="section wrap">
+  <h2 class="reveal">Download Revise</h2>
+  <p class="sub reveal">Free. Installs in under a minute.</p>
+
+  <div class="dl-grid">
+    <div class="install-card reveal">
       <div class="ver">
-        <img src="logo.png" alt="" width="64" height="64">
+        <img src="logo.png" alt="" width="68" height="68">
         <div>
           <div class="ver-name" id="verName">Revise</div>
-          <div class="ver-meta" id="verMeta">—</div>
+          <div class="ver-meta" id="verMeta">Loading latest version…</div>
         </div>
+        <span class="latest" id="latestTag" hidden>Latest</span>
       </div>
-      <a class="btn btn-lg btn-block js-download" id="mainDownload" href="#" aria-disabled="true">Download latest APK</a>
-      <p class="notes" id="verNotes"></p>
-      <p class="err" id="errBox" hidden>Could not load the latest version. Please refresh the page and try again.</p>
+      <a class="btn btn-lg btn-block js-download" id="mainDownload" href="#download" aria-disabled="true">Download latest APK</a>
+      <dl class="facts">
+        <div><dt>Version</dt><dd id="fVersion">–</dd></div>
+        <div><dt>Size</dt><dd id="fSize">–</dd></div>
+        <div><dt>Released</dt><dd id="fDate">–</dd></div>
+        <div><dt>Requires</dt><dd>Android 9 or newer</dd></div>
+      </dl>
+      <div class="notes-box" id="notesBox" hidden>
+        <h4>What's new</h4>
+        <ul id="verNotes"></ul>
+      </div>
+      <details class="sha" id="shaBox" hidden>
+        <summary>Verify the file (SHA-256)</summary>
+        <code id="shaVal"></code>
+        <button type="button" class="copy" id="copySha">Copy</button>
+      </details>
+      <p class="agree">By downloading you agree to the <a href="terms.html">Terms of Use</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+      <p class="err" id="errBox" hidden>Could not load the latest version. Please check your internet and refresh the page.</p>
+      <p class="desk" id="deskNote" hidden>You are on a computer. Open this page on your Android phone to install, or download the file here and send it to your phone.</p>
     </div>
 
-    <ol class="steps">
-      <li><b>Download</b> the APK using the button above. Your browser may warn that this type of file can harm your device. Choose <em>Download anyway</em>.</li>
-      <li><b>Open</b> the downloaded file from your notifications or the Downloads folder.</li>
-      <li>If asked, tap <b>Settings</b> and turn on <em>Allow from this source</em> for your browser or file manager, then go back.</li>
-      <li>Tap <b>Install</b>, then <b>Open</b>. That's it!</li>
-    </ol>
-    <p class="small">Revise is installed directly from this page, not from the Play Store. Once installed, the app updates itself and you can also update manually from inside the app.</p>
-  </section>
+    <div class="guide reveal">
+      <h3>How to install</h3>
+      <ol class="steps">
+        <li><b>Download</b> the APK with the button. If your browser warns that this type of file can be harmful, choose <em>Download anyway</em>.</li>
+        <li><b>Open the file</b> from the download notification or your Downloads folder.</li>
+        <li>If Android asks, tap <b>Settings</b> and turn on <em>Allow from this source</em> for your browser or file manager, then press back.</li>
+        <li>Tap <b>Install</b>, then <b>Open</b>. You're ready to go.</li>
+      </ol>
+      <div class="note"><b>Updating?</b> Just install the new APK over the old one. Your questions and progress stay safe. You can also update from inside the app.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section wrap narrow">
+  <h2 class="reveal">Questions, answered</h2>
+  <div class="faq reveal">
+    <details><summary>Is Revise free?</summary><p>Yes. You can download and use it for free.</p></details>
+    <details><summary>Why isn't it on the Play Store?</summary><p>Revise is shared directly through this page so students can get new versions quickly. Android shows a standard warning for apps installed this way. The steps above explain how to continue.</p></details>
+    <details><summary>Will I lose my data when I update?</summary><p>No. Installing a new version over the old one keeps your questions, sessions and settings. It is still a good idea to create a backup from the Home screen now and then.</p></details>
+    <details><summary>How do I move to a new phone?</summary><p>Create a backup from the Home screen, copy the file to the new phone, install Revise and use Restore. If you sign in, your study time also syncs.</p></details>
+    <details><summary>Does it work offline?</summary><p>Yes. Your questions, revision and focus timer work without internet. You only need internet to sync, sign in or download updates.</p></details>
+    <details><summary>What is the mentor link?</summary><p>It is optional. If you want guidance, you can link your account to a mentor, who can then see your study progress. You stay in control of the link.</p></details>
+    <details><summary>Which Android versions are supported?</summary><p>Android 9 and newer.</p></details>
+  </div>
+</section>
 </main>
 
 <footer>
-  <div class="brand"><img src="logo.png" alt="" width="26" height="26"><span>Revise</span></div>
-  <p>Made for students who revise.</p>
+  <div class="brand"><img src="logo.png" alt="" width="28" height="28"><span>Revise</span></div>
+  <p>Study smarter. Remember longer.</p>
+  <p class="small"><a href="#download">Download</a> · <a href="#features">Features</a> · <a href="#faq">FAQ</a></p>
+  <p class="legal-links"><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="delete-data.html">Delete my data</a></p>
 </footer>
 <script src="app.js"></script>
 </body>
