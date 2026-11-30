@@ -16,7 +16,7 @@
 <li><a href="#rights">Your rights</a></li><li><a href="#grievance">Grievance Officer</a></li><li><a href="#website">This website</a></li><li><a href="#changes">Changes</a></li></ol></div>
 
 <h2 id="who">1. Who we are</h2>
-<p>Revise (“the App”, “we”, “us”) is an Android app for question revision, focus timing and study statistics, published by <b>[Revise Team]</b>, [Prayagraj], India. For the purposes of the Digital Personal Data Protection Act, 2023 (“DPDP Act”), [Revise Team] is the Data Fiduciary for the personal data described here. Contact: <a href="mailto:[revise561@gmail.com]">[revise561@gmail.com]</a>.</p>
+<p>Revise (“the App”, “we”, “us”) is an Android app for question revision, focus timing and study statistics, published by <b>Revise Team</b>, Prayagraj, India. For the purposes of the Digital Personal Data Protection Act, 2023 (“DPDP Act”), Revise Team is the Data Fiduciary for the personal data described here. Contact: <a href="mailto:revise561@gmail.com">revise561@gmail.com</a>.</p>
 
 <h2 id="data">2. What we collect</h2>
 <h3>A. Stays on your phone (not sent to us)</h3>
@@ -30,9 +30,11 @@
 <tr><td>Study sessions</td><td>Start and end time, study time, break time, number of pauses, session type, and the subject it belongs to.</td></tr>
 <tr><td>Subjects</td><td>The names and colours of your Flow subjects (for example “Physics”).</td></tr>
 <tr><td>Live status</td><td>Whether you are idle or studying, the current subject, when the session started and time studied so far. This is updated while a session is running.</td></tr>
-<tr><td>Devices</td><td>An identifier and a name for each phone you use, so your study time can be combined across devices.</td></tr>
+<tr><td>Deleted sessions</td><td>When you delete a study session, we note that it was deleted so it is also removed from your other devices and from your mentor’s view.</td></tr>
+<tr><td>Devices</td><td>For each phone you use: a random identifier, the device name (for example “Samsung SM-A546”), the phone make and model, the app version, when it was first and last active, and whether it is studying right now. This lets you see “My devices”, remove a device, and lets only one device study at a time.</td></tr>
 <tr><td>Mentor features</td><td>Invite or activation codes you enter, the link between you and a mentor, and notes a mentor writes about you.</td></tr></table>
 <p>Your question text, images and solutions are <b>not</b> part of this upload.</p>
+<p>If Android’s own backup is turned on for your Google account, Android may back up the App’s data to your Google account. That is controlled by your phone settings and Google, not by us.</p>
 <h3>C. Technical data</h3>
 <p>When the App checks for updates or syncs, our hosting providers receive normal technical data such as your IP address and request time. We do not use this to track you across other apps or websites. We do not include advertising or third-party analytics in the App.</p>
 
@@ -41,12 +43,13 @@
 <tr><td>Internet</td><td>Sign in, sync, mentor link and update checks.</td></tr>
 <tr><td>Camera</td><td>To photograph a question. Optional.</td></tr>
 <tr><td>Notifications</td><td>Timer notification and reminders.</td></tr>
-<tr><td>Usage access, display over other apps, installed-apps list, foreground services, battery optimisation</td><td>Used by the focus-protection and timer features so a running session keeps working and can detect distracting apps. This information is processed on your device and is not uploaded.</td></tr>
+<tr><td>Usage access, display over other apps, installed-apps list, foreground services, battery optimisation</td><td>Used by the focus-protection and timer features so a running session keeps working and can detect distracting apps. This information is processed on your device and is not uploaded. Usage access is only used to see which app is in front while a focus session runs; the list of allowed apps stays on your phone.</td></tr>
 <tr><td>Storage (Android 9 and older)</td><td>To save backups, PDFs and downloaded updates.</td></tr>
 <tr><td>Install unknown apps (set by you in Android settings)</td><td>Only to install an update you chose to download.</td></tr></table>
 <p>You can withdraw any permission at any time in Android settings. Some features will then stop working.</p>
 
 <h2 id="why">4. Why we use your data</h2>
+<p>When you create an account you tick a box to accept the Terms of Use and this Privacy Policy and to confirm that you are 18 or older, or that a parent or guardian has allowed you to use it. The App keeps a note on your phone of when and which version you accepted.</p>
 <ul><li>To run the App: revision, timer, statistics, backup and PDF export.</li>
 <li>To let you sign in and sync study time across your devices.</li>
 <li>To show your progress to a mentor or parent <b>only when you (or your guardian) link or share it</b>.</li>
@@ -55,9 +58,9 @@
 <p>We process data you provide on the basis of your consent, which you give when you create an account or turn on sync or a mentor link. You may withdraw consent at any time (see Your rights). Withdrawal does not affect use already made before withdrawal.</p>
 
 <h2 id="share">5. Who can see your data</h2>
-<ul><li><b>A mentor you link:</b> can see your study sessions, subjects, live status and notes they write. A mentor may belong to a batch run by an institution.</li>
+<ul><li><b>A mentor you link:</b> can see your study sessions, subjects, live status and notes they write. A mentor may belong to a batch run by an institution. You can unlink a mentor yourself at any time in the App (Home, Mentor, Unlink), and they stop seeing your data.</li>
 <li><b>A parent or guardian with a share link:</b> a mentor may create a PIN-protected link that shows a student’s study progress to a parent. Only people you or your mentor give the link and PIN to can open it.</li>
-<li><b>Service providers:</b> we use Supabase (database and sign-in) and GitHub (hosting of this website and update files) to run the service. They process data on our behalf under their own terms and security measures. Servers may be located outside India.</li>
+<li><b>Service providers:</b> we use Supabase (database and sign-in), GitHub (hosting of this website and update files) and Netlify (hosting of the mentor website and the email verification and password reset pages) to run the service. They process data on our behalf under their own terms and security measures. Servers may be located outside India.</li>
 <li><b>Legal requirements:</b> we may disclose data if required by law or a competent authority.</li></ul>
 <p>We do not sell personal data, rent it out, or use it for advertising.</p>
 
@@ -72,10 +75,10 @@
 <p>Data is sent over encrypted connections. Access to stored data is restricted by account and by access rules in our database. No system is completely secure. If a personal data breach affects you, we will inform you and the authorities as the law requires.</p>
 
 <h2 id="rights">9. Your rights</h2>
-<p>Under the DPDP Act you can: get a summary of the data we hold and who it was shared with; ask us to correct or complete it; ask us to erase it; withdraw consent; have your grievance addressed; and nominate another person to exercise these rights if you die or become unable to. To use any right, email <a href="mailto:[revise561@gmail.com]">[revise561@gmail.com]</a> from your registered address, or follow <a href="delete-data.html">Delete my data</a>. We may need to confirm your identity. We reply within 30 days. If you are not satisfied, you may complain to the Data Protection Board of India once it is operational.</p>
+<p>Under the DPDP Act you can: get a summary of the data we hold and who it was shared with; ask us to correct or complete it; ask us to erase it; withdraw consent; have your grievance addressed; and nominate another person to exercise these rights if you die or become unable to. To use any right, email <a href="mailto:revise561@gmail.com">revise561@gmail.com</a> from your registered address, or follow <a href="delete-data.html">Delete my data</a>. We may need to confirm your identity. We reply within 30 days. If you are not satisfied, you may complain to the Data Protection Board of India once it is operational.</p>
 
 <h2 id="grievance">10. Grievance Officer</h2>
-<p>Name: <b>[Milind]</b><br>Email: <a href="mailto:[kumarmilind253@gmail.com]">[revise561@gmail.com]</a><br>Address: [Prayagraj, U.P. India]<br>We acknowledge complaints within 48 hours and aim to resolve them within 30 days.</p>
+<p>Name: <b>Milind</b><br>Email: <a href="mailto:revise561@gmail.com">revise561@gmail.com</a><br>Address: Prayagraj, Uttar Pradesh, India<br>We acknowledge complaints within 48 hours and aim to resolve them within 30 days.</p>
 
 <h2 id="website">11. This website</h2>
 <p>This website does not use cookies or analytics. It loads the Inter font from Google Fonts, so Google receives your IP address, and it fetches the latest release details from our Supabase server. The APK is downloaded from GitHub, which receives your IP address under its own privacy policy.</p>
